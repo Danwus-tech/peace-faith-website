@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find worship services, community gatherings and upcoming events at Peace Faith Tabernacle Church.">
+    <title>Events | Peace Faith Tabernacle Church</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=20261025">
+
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="header">
+
+        <div class="container header-container">
+
+            <a href="index.html" class="logo-area">
+
+                <div class="logo">
+                    <img src="images/logo.jpg" alt="Peace Faith Tabernacle Church Logo">
+                </div>
+
+                <div class="church-name">
+                    <h2>Peace Faith</h2>
+                    <span>Tabernacle Church</span>
+                </div>
+
+            </a>
+
+
+            <button class="menu-button" id="menuButton" type="button" aria-label="Open navigation menu"
+                aria-controls="navbar" aria-expanded="false">
+
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
+                    <line x1="4" y1="6" x2="20" y2="6"></line>
+                    <line x1="4" y1="12" x2="20" y2="12"></line>
+                    <line x1="4" y1="18" x2="20" y2="18"></line>
+                </svg>
+
+            </button>
+
+
+            <nav class="navbar" id="navbar" aria-label="Primary navigation">
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="ministries.html">Ministries</a>
+                <a href="sermons.html">Sermons</a>
+                <a href="events.html" class="active" aria-current="page">Events</a>
+                <a href="index.html#give">Give</a>
+                <a href="contact.html">Contact</a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main id="main-content">
+
+        <section class="page-hero">
+
+            <div class="page-hero-content">
+
+                <p class="section-label">
+                    WHAT'S HAPPENING
+                </p>
+
+                <h1>Upcoming Events</h1>
+
+                <p>
+                    Stay connected with what's happening
+                    at Peace Faith Tabernacle Church.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <section class="page-gallery">
+            <div class="section-header">
+                <p class="section-label">EVENT HIGHLIGHTS</p>
+                <h2>Moments From Our Gatherings</h2>
+                <p>Showcase images from previous events, conferences, and church activities.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <figure class="gallery-card">
+                    <img src="images/auditorium.jpg" alt="Event worship gathering">
+                    <figcaption>
+                        <strong>Conference Weekend</strong>
+                        <span>Worship and teaching</span>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-card">
+                    <img src="images/building.jpg" alt="Community event at the church">
+                    <figcaption>
+                        <strong>Community Outreach</strong>
+                        <span>Serving with compassion</span>
+                    </figcaption>
+                </figure>
+                <figure class="gallery-card">
+                    <img src="images/Abraham and Isaac.jpg" alt="Youth event image">
+                    <figcaption>
+                        <strong>Youth Fellowship</strong>
+                        <span>Connecting and growing</span>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="page-posts">
+            <div class="section-header">
+                <p class="section-label">EVENT NEWS</p>
+                <h2>Latest Event Updates</h2>
+                <p>Use this section for announcements, event recaps, and ministry moments.</p>
+            </div>
+
+            <div class="post-grid">
+                <article class="post-card">
+                    <img src="images/national convention.jpg" alt="Conference update image">
+                    <div class="post-content">
+                        <span class="post-tag">Conference</span>
+                        <h3>Special Conference</h3>
+                        <p>A time of prayer, teaching, and spiritual refreshment for the whole church family.</p>
+                        <a href="contact.html">Read More</a>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <img src="images/watch night.jpg" alt="Outreach post image">
+                    <div class="post-content">
+                        <span class="post-tag">Outreach</span>
+                        <h3>Community Impact</h3>
+                        <p>We continue to share God's love with families through practical care and support.</p>
+                        <a href="contact.html">Read More</a>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <img src="images/Youth convention.jpg" alt="Youth event image">
+                    <div class="post-content">
+                        <span class="post-tag">Youth</span>
+                        <h3>Youth Gathering</h3>
+                        <p>Young people are growing in faith, fellowship, and leadership through intentional discipleship.</p>
+                        <a href="contact.html">Read More</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="events">
+
+            <div class="section-header">
+
+                <p class="section-label">
+                    JOIN US
+                </p>
+
+                <h2>Upcoming Events</h2>
+
+            </div>
+
+
+            <div class="events-container" data-events-feed>
+                <p class="empty-state">Upcoming events are loading. Please check back soon.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 19V5"></path>
+            <path d="m6 11 6-6 6 6"></path>
+        </svg>
+    </button>
+
+    <footer class="footer">
+
+        <div class="footer-bottom">
+            <nav class="footer-social" aria-label="Social media">
+                <a class="footer-social-icon" href="https://www.facebook.com/people/Peace-Faith-Tabernacle/100076225146094/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.4 21v-8.2h2.8l.4-3.2h-3.2V7.5c0-.9.3-1.5 1.4-1.5h1.9V3.2c-.3 0-1.3-.2-2.5-.2-2.6 0-4.3 1.6-4.3 4.4v2.2H7v3.2h2.9V21z" fill="currentColor"></path></svg></a>
+                <a class="footer-social-icon" href="https://www.tiktok.com/@pfaith.tv0" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.11V2h-3.8v13.08a2.89 2.89 0 1 1-2.89-2.89 2.82 2.82 0 0 1 .88.14V8.45a6.75 6.75 0 1 0 5.81 6.66V8.45a8.55 8.55 0 0 0 5 1.61V6.3a4.84 4.84 0 0 1-1.23.39z" fill="currentColor"></path></svg></a>
+                <a class="footer-social-icon" href="https://www.youtube.com/@pfaith1" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="4"></rect><path d="m10 9 5 3-5 3z" fill="currentColor"></path></svg></a>
+            </nav>
+
+            <p>
+                © 2026 Peace Faith Tabernacle Church.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

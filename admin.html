@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Content Dashboard | Peace Faith Tabernacle Church</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=20261025">
+</head>
+<body class="admin-body">
+    <header class="admin-topbar">
+        <a class="admin-brand" href="/" aria-label="Peace Faith Tabernacle Church home">
+            <img src="images/logo.jpg" alt="">
+            <span>Peace Faith <small>Content dashboard</small></span>
+        </a>
+        <div class="admin-topbar-actions">
+            <a class="admin-view-site" href="/">View site</a>
+            <button id="logoutButton" class="btn btn-muted" type="button" hidden>Sign out</button>
+        </div>
+    </header>
+
+    <main class="admin-main">
+        <section id="loginPanel" class="admin-login" aria-labelledby="loginTitle">
+            <p class="section-label">Administration</p>
+            <h1 id="loginTitle">Sign in</h1>
+            <p>Update website text, manage church events and check the latest YouTube uploads.</p>
+            <form id="loginForm" class="admin-form">
+                <div class="form-group">
+                    <label for="adminUsername">Username</label>
+                    <input id="adminUsername" name="username" autocomplete="username" value="admin" required>
+                </div>
+                <div class="form-group">
+                    <label for="adminPassword">Password</label>
+                    <div class="password-field">
+                        <input id="adminPassword" name="password" type="password" autocomplete="current-password" required>
+                        <button id="toggleAdminPassword" class="password-toggle" type="button"
+                            aria-controls="adminPassword" aria-label="Show password" aria-pressed="false">Show</button>
+                    </div>
+                </div>
+                <button class="btn btn-primary" type="submit">Sign in</button>
+                <p id="loginStatus" class="admin-status" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section id="dashboard" class="admin-dashboard" aria-labelledby="dashboardTitle" hidden>
+            <div class="admin-heading">
+                <div>
+                    <p class="section-label">Content studio</p>
+                    <h1 id="dashboardTitle">Website content</h1>
+                    <p>Edit page text and events here. New YouTube uploads are imported automatically.</p>
+                </div>
+                <button id="refreshVideosButton" class="btn btn-muted" type="button">Refresh videos</button>
+            </div>
+
+            <div class="admin-layout">
+                <section class="admin-panel admin-content-panel" aria-labelledby="contentEditorTitle">
+                    <div class="admin-panel-heading">
+                        <div>
+                            <p class="section-label">Page content</p>
+                            <h2 id="contentEditorTitle">Edit website text</h2>
+                        </div>
+                    </div>
+                    <form id="contentForm" class="admin-form">
+                        <div id="contentFields" class="admin-content-fields"></div>
+                        <button id="saveContentButton" class="btn btn-primary" type="submit">Save website content</button>
+                        <p id="contentStatus" class="admin-status" role="status" aria-live="polite"></p>
+                    </form>
+                </section>
+
+                <section class="admin-panel" aria-labelledby="eventEditorTitle">
+                    <div class="admin-panel-heading">
+                        <div>
+                            <p class="section-label">Events</p>
+                            <h2 id="eventEditorTitle">Add an event</h2>
+                        </div>
+                        <button id="clearEventButton" class="admin-text-button" type="button">Clear form</button>
+                    </div>
+                    <form id="eventForm" class="admin-form">
+                        <input id="eventId" name="id" type="hidden">
+                        <div class="form-group">
+                            <label for="eventTitle">Event title</label>
+                            <input id="eventTitle" name="title" maxlength="120" required>
+                        </div>
+                        <div class="admin-field-row">
+                            <div class="form-group">
+                                <label for="eventCategory">Category</label>
+                                <input id="eventCategory" name="category" maxlength="60" placeholder="Community" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="eventDate">Date</label>
+                                <input id="eventDate" name="date" type="date" required>
+                            </div>
+                        </div>
+                        <div class="admin-field-row">
+                            <div class="form-group">
+                                <label for="eventTime">Time</label>
+                                <input id="eventTime" name="time" maxlength="40" placeholder="9:00 AM" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="eventLocation">Location</label>
+                                <input id="eventLocation" name="location" maxlength="160" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="eventDescription">Description</label>
+                            <textarea id="eventDescription" name="description" rows="4" maxlength="2000" required></textarea>
+                        </div>
+                        <button id="saveEventButton" class="btn btn-primary" type="submit">Publish event</button>
+                        <p id="eventStatus" class="admin-status" role="status" aria-live="polite"></p>
+                    </form>
+                </section>
+
+                <section class="admin-panel" aria-labelledby="eventListTitle">
+                    <div class="admin-panel-heading">
+                        <div>
+                            <p class="section-label">Published</p>
+                            <h2 id="eventListTitle">Events</h2>
+                        </div>
+                        <span id="eventCount" class="admin-count">0</span>
+                    </div>
+                    <div id="eventList" class="admin-list" aria-live="polite"></div>
+                </section>
+
+                <section class="admin-panel admin-video-panel" aria-labelledby="videoListTitle">
+                    <div class="admin-panel-heading">
+                        <div>
+                            <p class="section-label">YouTube · @pfaith1</p>
+                            <h2 id="videoListTitle">Latest uploads</h2>
+                        </div>
+                        <span id="videoStatus" class="admin-muted"></span>
+                    </div>
+                    <div id="youtubeVideoList" class="admin-video-list" aria-live="polite"></div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <script src="admin.js" defer></script>
+</body>
+</html>
